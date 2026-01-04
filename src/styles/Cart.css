@@ -1,0 +1,15 @@
+.summary-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.summary-modal {
+  background: white;
+  padding: 30px;
+  width: 400px;
+  border-radius: 8px;
+}

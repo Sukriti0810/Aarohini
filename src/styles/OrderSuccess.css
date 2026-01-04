@@ -1,0 +1,13 @@
+.success-container {
+  padding: 60px;
+  text-align: center;
+}
+
+.continue-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #2874f0;
+  color: white;
+  text-decoration: none;
+}

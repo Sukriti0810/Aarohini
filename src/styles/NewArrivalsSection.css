@@ -1,0 +1,139 @@
+/* NewArrivalsSection.css */
+
+/* Section wrapper */
+.new-arrivals-section {
+  padding: 2rem 1rem;
+  background-color: #fdfdfd;
+}
+
+/* Section title */
+.new-arrivals-section .section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #333;
+}
+
+/* Grid layout */
+.new-arrivals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  justify-items: center;
+}
+
+/* Individual product/arrival card */
+.arrival-card {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 250px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.arrival-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Product image */
+.arrival-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Product name */
+.arrival-card h3 {
+  font-size: 1.1rem;
+  margin: 0.5rem 0 0.25rem 0;
+  color: #222;
+}
+
+/* Price styling */
+.arrival-card .price {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #e53935; /* red for price */
+  margin-bottom: 0.5rem;
+}
+
+/* View product button */
+.arrival-card .view-btn {
+  background-color: #4caf50;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 0.8rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.arrival-card .view-btn:hover {
+  background-color: #43a047;
+}
+
+/* Wishlist icon (optional) */
+.arrival-card .wishlist-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 1.3rem;
+  cursor: pointer;
+  color: #e53935;
+  user-select: none;
+}
+
+/* View more button at the bottom */
+.view-more-wrapper {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.view-more-btn {
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  background-color: #2196f3;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.view-more-btn:hover {
+  background-color: #1976d2;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .arrival-card img {
+    height: 180px;
+  }
+
+  .new-arrivals-grid {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .arrival-card img {
+    height: 150px;
+  }
+
+  .new-arrivals-section .section-title {
+    font-size: 1.5rem;
+  }
+
+  .arrival-card .view-btn {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+  }
+}

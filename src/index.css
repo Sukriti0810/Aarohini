@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+}
+
+.layout {
+  display: flex;
+  padding: 30px;
+  gap: 30px;
+}
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
