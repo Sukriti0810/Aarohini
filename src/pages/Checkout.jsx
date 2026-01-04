@@ -1,104 +1,242 @@
+import "../styles/Checkout.css";
+import { useCart } from "../context/CartContext";
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { useCart } from "../context/CartContext";
-import "../styles/Checkout.css";
 
-export default function Checkout() {
-  const { cart, clearCart } = useCart();
+const Checkout = () => {
+  const { cart } = useCart();
   const navigate = useNavigate();
 
-  // DELIVERY DETAILS
+  // FORM STATES
+  const [email, setEmail] = useState("");
+  const [hostel, setHostel] = useState("");
+  const [firstName, setFirstName] = useState("");
+  const [lastName, setLastName] = useState("");
   const [address, setAddress] = useState("");
   const [phone, setPhone] = useState("");
+  const [altPhone, setAltPhone] = useState("");
 
-  // PAYMENT (ADITI STYLE)
+  // PAYMENT STATES
   const [paymentMode, setPaymentMode] = useState("");
+  const [upiApp, setUpiApp] = useState("");
+  const [cardNumber, setCardNumber] = useState("");
+  const [expiry, setExpiry] = useState("");
+  const [cvv, setCvv] = useState("");
 
-  const handlePlaceOrder = () => {
-    if (!address.trim()) {
-      alert("Address required");
-      return;
+  const subtotal = cart.reduce(
+    (sum, item) => sum + item.price * item.quantity,
+    0
+  );
+  const shipping = 20;
+  const total = subtotal + shipping;
+
+  // ✅ FORM VALIDATION
+  const isFormValid = () => {
+    if (
+      !email ||
+      !hostel ||
+      !firstName ||
+      !lastName ||
+      !address ||
+      phone.length !== 10 ||
+      !paymentMode
+    ) {
+      return false;
     }
 
-    if (phone.length !== 10) {
-      alert("Valid phone number required");
-      return;
-    }
+    if (paymentMode === "UPI" && !upiApp) return false;
+    if (
+      paymentMode === "CARD" &&
+      (!cardNumber || !expiry || !cvv)
+    )
+      return false;
 
-    if (!paymentMode) {
-      alert("Select payment method");
-      return;
-    }
-
-    // Order stored (optional)
-    const order = {
-      items: cart,
-      address,
-      phone,
-      paymentMode,
-      date: new Date().toLocaleString(),
-    };
-
-    localStorage.setItem("lastOrder", JSON.stringify(order));
-
-    clearCart();
-    navigate("/order-success");
+    return true;
   };
 
   return (
     <div className="checkout-wrapper">
+      {/* LEFT */}
       <div className="checkout-left">
-        <h2>Delivery Details</h2>
-
-        <textarea
-          placeholder="Full delivery address"
-          value={address}
-          onChange={(e) => setAddress(e.target.value)}
+        <h2>Contact</h2>
+        <input
+          type="email"
+          placeholder="Email Address *"
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          required
         />
+
+        <h2>Delivery</h2>
+        <select
+          value={hostel}
+          onChange={(e) => setHostel(e.target.value)}
+          required
+        >
+          <option value="">Select Hostel *</option>
+          <option>Shri Shanta Soudh</option>
+          <option>Shri Shanta Vishwa Needam</option>
+          <option>Shri Shanta Nilaya</option>
+          <option>Shri Shanta Nikay</option>
+          <option>Shri Shanta Ayanam</option>
+          <option>Shri Shanta Vatika</option>
+          <option>Shri Shanta Alaya</option>
+          <option>Shri Shanta Nagram</option>
+          <option>Shri Shanta Kulam</option>
+          <option>Shri Shanta Neri</option>
+          <option>Shri Shanta Gram</option>
+          <option>Shri Shanta Nishantam</option>
+          <option>Shri Shanta Aawas</option>
+        </select>
+
+        <div className="row">
+          <input
+            placeholder="First Name *"
+            value={firstName}
+            onChange={(e) => setFirstName(e.target.value)}
+            required
+          />
+          <input
+            placeholder="Last Name *"
+            value={lastName}
+            onChange={(e) => setLastName(e.target.value)}
+            required
+          />
+        </div>
 
         <input
-          placeholder="10-digit phone number"
-          value={phone}
-          maxLength="10"
-          onChange={(e) => setPhone(e.target.value.replace(/\D/g, ""))}
+          placeholder="Address *"
+          value={address}
+          onChange={(e) => setAddress(e.target.value)}
+          required
         />
 
-        <h2>Payment Method</h2>
-
-        <label>
+        <div className="row">
           <input
-            type="radio"
-            name="payment"
-            value="COD"
-            onChange={(e) => setPaymentMode(e.target.value)}
+            placeholder="Phone Number *"
+            value={phone}
+            maxLength="10"
+            onChange={(e) =>
+              setPhone(e.target.value.replace(/\D/g, ""))
+            }
+            required
           />
-          Cash on Delivery
+          <input
+            placeholder="Alternate Phone Number"
+            value={altPhone}
+            maxLength="10"
+            onChange={(e) =>
+              setAltPhone(e.target.value.replace(/\D/g, ""))
+            }
+          />
+        </div>
+
+        <label className="save-info">
+          <input type="checkbox" /> Save this info for future
         </label>
 
-        <label>
-          <input
-            type="radio"
-            name="payment"
-            value="UPI"
-            onChange={(e) => setPaymentMode(e.target.value)}
-          />
-          UPI
-        </label>
+        {/* PAYMENT */}
+        <h2>Payment</h2>
 
-        <label>
-          <input
-            type="radio"
-            name="payment"
-            value="CARD"
-            onChange={(e) => setPaymentMode(e.target.value)}
-          />
-          Debit / Credit Card
-        </label>
+        <label className="payment-label">Mode of Payment</label>
+        <select
+          value={paymentMode}
+          onChange={(e) => setPaymentMode(e.target.value)}
+          required
+        >
+          <option value="">Select Payment Mode *</option>
+          <option value="UPI">UPI</option>
+          <option value="CARD">Credit / Debit Card</option>
+          <option value="COD">Cash on Delivery</option>
+        </select>
 
-        <button className="pay-btn" onClick={handlePlaceOrder}>
-          PLACE ORDER
+        {/* UPI */}
+        {paymentMode === "UPI" && (
+          <div className="payment-box">
+            <select
+              value={upiApp}
+              onChange={(e) => setUpiApp(e.target.value)}
+              required
+            >
+              <option value="">Select UPI App *</option>
+              <option>Paytm</option>
+              <option>Google Pay</option>
+              <option>PhonePe</option>
+            </select>
+          </div>
+        )}
+
+        {/* CARD */}
+        {paymentMode === "CARD" && (
+          <div className="payment-box">
+            <input
+              placeholder="Card Number *"
+              value={cardNumber}
+              onChange={(e) => setCardNumber(e.target.value)}
+            />
+            <div className="row">
+              <input
+                placeholder="MM / YY *"
+                value={expiry}
+                onChange={(e) => setExpiry(e.target.value)}
+              />
+              <input
+                placeholder="CVV *"
+                value={cvv}
+                onChange={(e) => setCvv(e.target.value)}
+              />
+            </div>
+          </div>
+        )}
+
+        {/* COD */}
+        {paymentMode === "COD" && (
+          <div className="payment-box cod-box">
+            Cash will be collected on delivery.
+          </div>
+        )}
+
+        <button
+          className="pay-btn"
+          disabled={!isFormValid()}
+          onClick={() => navigate("/order-success")}
+        >
+          Pay Now
         </button>
+      </div>
+
+      {/* RIGHT */}
+      <div className="checkout-right">
+        {cart.map((item) => (
+          <div key={`${item.id}-${item.size}`} className="summary-item">
+            <img src={item.image} alt={item.title} />
+            <div>
+              <p className="title">{item.title}</p>
+              <p>Size: {item.size}</p>
+              <strong>₹{item.price}</strong>
+            </div>
+          </div>
+        ))}
+
+        <div className="price-line">
+          <span>Subtotal</span>
+          <span>₹{subtotal}</span>
+        </div>
+
+        <div className="price-line">
+          <span>Shipping</span>
+          <span>₹{shipping}</span>
+        </div>
+
+        <hr />
+
+        <div className="price-line total">
+          <span>Total</span>
+          <span>₹{total}</span>
+        </div>
       </div>
     </div>
   );
-}
+};
+
+export default Checkout;

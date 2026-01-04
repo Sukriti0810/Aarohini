@@ -8,11 +8,12 @@ import Checkout from "./pages/Checkout";
 import OrderSuccess from "./pages/OrderSuccess";
 import Terms from "./pages/Terms";
 import Wishlist from "./pages/Wishlist";
+import JobApply from "./pages/JobApply"; 
 import "./App.css";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup";
 
-
+import About from "./pages/About";
 
 export default function App() {
   const location = useLocation();
@@ -32,6 +33,8 @@ export default function App() {
         <Route path="/wishlist" element={<Wishlist />} />
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/jobapply" element={<JobApply />} />
       </Routes>
 
       {!hideHeaderFooter && <Footer />}

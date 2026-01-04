@@ -205,15 +205,11 @@ function Signup() {
 
   return (
     <div className="signup-wrapper">
-      <div
-        className="left-image"
-        style={{ backgroundImage: "url('/img.png')" }}
-      ></div>
+    
+
 
       <div className="right-form">
-        <div className="logo">
-          <img src="/logo.png" alt="Aarohini Logo" className="logo-img" />
-        </div>
+       
 
         <h2>Create Account</h2>
 

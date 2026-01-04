@@ -4,7 +4,7 @@ export const products = Array.from({ length: 12 }, (_, i) => ({
   name: "Women Printed Straight Kurti",
   image: `/products/P${i + 1}.png`,
   pricing: {
-    mrp: 999,
+    mrp: 1500,
     discountPercent: 63,
   },
   rating: {
@@ -15,13 +15,13 @@ export const products = Array.from({ length: 12 }, (_, i) => ({
     "Premium cotton blend kurti with elegant print and comfortable fit.",
 }));
 
-export const handicrafts = Array.from({ length: 5 }, (_, i) => ({
+export const handicrafts = Array.from({ length: 8 }, (_, i) => ({
   id: i + 101,
   type: "handicraft",
   name: "Handcrafted Ethnic Decor Item",
   image: `/handicraft/H${i + 1}.png`,
   pricing: {
-    mrp: 1499,
+    mrp: 699,
     discountPercent: 40,
   },
   rating: {

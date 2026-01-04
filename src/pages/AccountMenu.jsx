@@ -1,6 +1,7 @@
 import { useNavigate } from "react-router-dom";
 import { useCart } from "../context/CartContext";
 import { useWishlist } from "../context/WishlistContext";
+
 import "../styles/AccountMenu.css";
 
 export default function AccountMenu({ open, setOpen }) {
@@ -71,9 +72,19 @@ export default function AccountMenu({ open, setOpen }) {
             Wishlist ❤️ {wishlist.length > 0 && `(${wishlist.length})`}
           </button>
 
-          {/* Display only */}
-          <button className="pointer-btn">Saved Addresses</button>
-          <button className="pointer-btn">Contact Us</button>
+          {/* Job Apply */}
+<button
+  className="pointer-btn"
+  onClick={() => {
+    setOpen(false);
+    navigate("/jobapply");
+  }}
+>
+  Job Apply 💼
+</button>
+
+    
+       
         </div>
       </div>
     </div>

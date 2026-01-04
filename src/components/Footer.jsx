@@ -6,7 +6,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer-links">
         <Link to="/about">About Us</Link>
-        <Link to="/contact">Contact Us</Link>
+
         <Link to="/terms">Terms & Conditions</Link>
       </div>
 

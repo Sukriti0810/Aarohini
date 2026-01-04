@@ -48,11 +48,15 @@ export default function SuggestedForYouSection() {
       </div>
 
       {/* ✅ View More button navigates to clothing page */}
-      <div className="view-more-wrapper">
-        <Link to="/home?section=clothing">
-          <button className="view-more-btn">View More</button>
-        </Link>
-      </div>
+     <div className="view-more-wrapper">
+  <Link
+    to="/?section=clothing"
+    onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+  >
+    <button className="view-more-btn">View More</button>
+  </Link>
+</div>
+
     </section>
   );
 }

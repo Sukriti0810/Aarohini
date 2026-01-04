@@ -1,37 +1,116 @@
-.checkout-container {
-  max-width: 600px;
-  margin: 40px auto;
-  padding: 30px;
-  background: #fff;
-  border-radius: 8px;
-}
-
-.checkout-section {
-  margin-bottom: 20px;
-}
-
-.checkout-section textarea,
-.checkout-section input {
-  width: 100%;
-  padding: 10px;
-  margin-top: 8px;
-}
-
-.checkout-summary {
-  margin-top: 30px;
-  text-align: center;
-}
-
-.checkout-summary button {
-  padding: 12px 25px;
-  background: #2874f0;
-  color: white;
-  border: none;
-  cursor: pointer;
-  font-size: 16px;
-}
-
-.empty-cart {
+.checkout-wrapper {
+  display: flex;
+  gap: 40px;
   padding: 40px;
-  text-align: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.checkout-left {
+  flex: 2;
+}
+
+.checkout-right {
+  flex: 1;
+  border-left: 1px solid #ddd;
+  padding-left: 25px;
+}
+
+.checkout-left h2 {
+  margin: 25px 0 10px;
+}
+
+.checkout-left input,
+.checkout-left select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+.save-info {
+  display: block;
+  margin: 15px 0;
+}
+
+.payment-box {
+  background: #f7f7f7;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+.cod-box {
+  font-size: 14px;
+}
+
+.pay-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  background: #d4a0dc;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* RIGHT */
+.summary-item {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.summary-item img {
+  width: 70px;
+  height: auto;
+}
+
+.summary-item .title {
+  font-weight: 600;
+}
+
+.discount-row {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.discount-row input {
+  flex: 1;
+  padding: 10px;
+}
+
+.discount-row button {
+  padding: 10px 14px;
+}
+
+.price-line {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.price-line.total {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.payment-label {
+  display: block;
+  margin: 10px 0 6px;
+  font-weight: 600;
+}
+
+.pay-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
 }

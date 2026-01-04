@@ -68,9 +68,6 @@ export default function Header() {
         {/* ❤️ WISHLIST */}
         <Link to="/wishlist" className="wishlist-link">
           ❤️
-          {wishlist.length > 0 && (
-            <span className="wishlist-count">{wishlist.length}</span>
-          )}
         </Link>
 
         {/* 🛒 CART */}

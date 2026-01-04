@@ -1,10 +1,11 @@
 /* ===== HEADER ===== */
 .header {
   display: flex;
+   height: 64px;       
   align-items: center;
-  padding: 16px 40px;
+padding: 16px 40px; /* ↓ reduced height */
   background-color: #fff;
-  box-shadow: 0 2px 6px rgba(27, 5, 5, 0.08);
+  box-shadow: 0 2px 9px rgba(27, 5, 5, 0.08);
 }
 
 /* ===== LOGO (UNCHANGED LOOK) ===== */
@@ -61,7 +62,7 @@ nav a:hover {
 /* ===== RIGHT ICONS ===== */
 .cart-link,
 nav span {
-  margin-left: 22px;
+  margin-left: 4px;
 }
 
 
@@ -148,7 +149,7 @@ section {
  
   margin-left: 16px;
 }
-
+/* 
 .wishlist-count {
   position: absolute;
   top: -6px;
@@ -158,10 +159,10 @@ section {
   font-size: 12px;
   padding: 2px 6px;
   border-radius: 50%;
-}
+} */
 .wishlist-link {
-  margin-right: 10px; /* optional, for spacing before cart icon */
+  margin-right: 0px; /* optional, for spacing before cart icon */
 }
 .profile-icon {
-  margin-right: 18px; /* adjust value as needed */
+  margin-right: 30px; /* adjust value as needed */
 }

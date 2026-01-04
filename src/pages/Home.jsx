@@ -7,8 +7,8 @@ import "../App.css";
 // Sukriit's components
 import Handicraft from "../components/Handicraft";
 import Testimonials from "../components/Testimonials";
-import Footer from "../components/Footer";
-import Header from "../components/Header";
+// import Footer from "../components/Footer";
+// import Header from "../components/Header";
 import Homebanner from "../components/Homebanner";
 import SimilarProducts from "../components/SimilarProducts";
 import NewArrivalsSection from "../components/NewArrivalsSection"; // ✅ import the new component
@@ -39,21 +39,16 @@ export default function Home() {
       {/* 🔹 ONLY HANDICRAFT */}
       {section === "handicraft" && <HandicraftGrid />}
 
-      {/* 🔹 HOME (NO PRODUCTS) */}
       {!section && (
-        <>
-          <Header />
-          <Homebanner />
-          <SimilarProducts />
+  <>
+    <Homebanner />
+    <SimilarProducts />
+    <NewArrivalsSection items={allItems} />
+    <Handicraft />
+    <Testimonials />
+  </>
+)}
 
-          {/* ✅ Use the new component */}
-          <NewArrivalsSection items={allItems} />
-
-          <Handicraft />
-          <Testimonials />
-          <Footer />
-        </>
-      )}
     </div>
   );
 }

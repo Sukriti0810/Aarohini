@@ -1,6 +1,6 @@
 import { useState, useRef } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import "../styles/Signup.css";
+import "../styles/Login.css";
 
 // 🔥 Firebase
 import { auth } from "../firebase";
@@ -141,10 +141,8 @@ function Login() {
       ></div>
 
       {/* RIGHT FORM */}
-      <div className="right-form">
-        <div className="logo">
-          <img src="/logo.png" alt="Aarohini Logo" className="logo-img" />
-        </div>
+      <div className="center-form">
+       
 
         <h2>Sign In To AAROHINI</h2>
 

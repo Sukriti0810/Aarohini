@@ -1,12 +1,14 @@
 * {
   box-sizing: border-box;
   font-family: Arial, sans-serif;
+ 
 }
 
 .signup-wrapper {
   display: flex;
   height: 100vh;
   background: white;
+ align-items: center;
 }
 
 .left-image {
@@ -22,7 +24,10 @@
 /* RIGHT FORM */
 .right-form {
   width: 55%;
-  padding: 60px 80px;
+  padding: 40px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .logo {
@@ -176,9 +181,10 @@ input {
 .phone-otp-row {
   display: flex;
   gap: 14px;
-  width: 50%;
+  width: 100%;      /* ✅ full width */
   align-items: center;
 }
+
 
 .phone-btn {
   flex: 1;
