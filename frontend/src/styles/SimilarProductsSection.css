@@ -1,0 +1,99 @@
+.suggest-section {
+  margin: 60px 0;
+  text-align: center;
+}
+
+.suggest-section h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+/* WRAPPER */
+.slider-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0 60px;
+}
+
+/* SLIDER */
+.slider {
+  display: flex;
+  gap: 25px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px;
+}
+
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* CARD */
+.suggest-card {
+  min-width: 220px;
+  max-width: 220px;
+  background: white;
+  border-radius: 14px;
+  padding: 12px;
+  text-decoration: none;
+  color: black;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+/* IMAGE */
+.suggest-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* TITLE */
+.suggest-card .title {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* PRICE */
+.suggest-card .price {
+  margin-top: 5px;
+  font-size: 15px;
+  font-weight: 600;
+  color: red;
+}
+
+/* ARROWS */
+.nav-btn {
+  position: absolute;
+  background: white;
+  border: none;
+  font-size: 28px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  z-index: 10;
+}
+
+.nav-btn.left {
+  left: 10px;
+}
+
+.nav-btn.right {
+  right: 10px;
+}
+
+/* SHOW MORE */
+.show-more {
+  margin-top: 25px;
+  padding: 10px 22px;
+  background: #8e44ad;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}

@@ -1,0 +1,59 @@
+.seller-login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.seller-login-card {
+  width: 420px;
+  padding: 40px;
+  border-radius: 20px;
+  border: 1px solid #eee;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.seller-login-card h1 {
+  margin-bottom: 30px;
+  color: #7c3aed;
+}
+
+.seller-login-card input {
+  width: 100%;
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 20px;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field input {
+  padding-right: 50px;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 16px;
+  background: #4612b5;
+  color: white;
+  border: none;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-error {
+  color: #d93025;
+}

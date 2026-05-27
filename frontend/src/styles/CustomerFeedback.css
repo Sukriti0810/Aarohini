@@ -1,0 +1,124 @@
+/* Reuse same wrapper & box */
+.contact-wrapper {
+  min-height: 80vh;
+  background: linear-gradient(120deg, #ffe0f0, #f4e4ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.contact-box {
+  background: white;
+  width: 420px;
+  padding: 40px 35px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(255, 105, 180, 0.2);
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.contact-box h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  background: linear-gradient(135deg, #ff4fb1, #b44cff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.contact-box p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.contact-box input,
+.contact-box textarea {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: 1px solid #f3c5e3;
+  background: #fff0f8;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.contact-box input:focus,
+.contact-box textarea:focus {
+  outline: none;
+  border-color: #ff4fb1;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(255, 79, 177, 0.15);
+}
+
+/* ⭐ Rating */
+.rating-section {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.rating-section p {
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.stars {
+  display: flex;
+  gap: 5px;
+}
+
+.star {
+  font-size: 24px;
+  cursor: pointer;
+  color: #ccc;
+  transition: 0.2s;
+}
+
+.star.active {
+  color: #ff4fb1;
+}
+
+.star:hover {
+  transform: scale(1.2);
+}
+
+/* Button */
+.contact-box button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #ff4fb1, #b44cff);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-box button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(255, 79, 177, 0.4);
+}
+
+/* Status */
+.contact-status {
+  margin-top: 10px;
+  font-weight: 600;
+  color: #ff4fb1;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

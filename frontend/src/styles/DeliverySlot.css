@@ -1,0 +1,58 @@
+.slot-container {
+  max-width: 500px;
+  margin: 40px auto 80px;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.slot-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.slot-container label {
+  font-weight: 600;
+  margin-top: 15px;
+  display: block;
+}
+
+.slot-container input,
+.slot-container select {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1.5px solid #ccc;
+}
+
+.slot-container button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.slot-container button:disabled {
+  background: #94a3b8;
+}
+
+.accept-box {
+  margin-top: 25px;
+  padding: 15px;
+  background: #ecfeff;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.accept-btn {
+  margin-top: 10px;
+  background: #16a34a;
+}

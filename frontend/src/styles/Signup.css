@@ -1,0 +1,190 @@
+/* ================================
+   FULL PAGE CENTER ALIGNMENT
+================================ */
+.signup-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f7f7fb;
+}
+
+/* ================================
+   SIGNUP CARD
+================================ */
+.right-form {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+
+  padding: 32px 28px;
+  border-radius: 12px;
+
+  border: 1.5px solid #e6e6ef;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ================================
+   HEADING
+================================ */
+.right-form h2 {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+/* ================================
+   SOCIAL BUTTON ROW
+================================ */
+.social-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.social-row button {
+  flex: 1;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* ================================
+   GOOGLE BUTTON
+================================ */
+.google-btn {
+  background: #a3a7d9;
+  border: 1.5px solid #dcdcdc;
+  color: #000000;
+}
+
+.google-btn:hover {
+  background: #6a5acd;
+}
+
+/* ================================
+   EMAIL BUTTON
+================================ */
+.email-btn {
+  background: #a3a7d9;
+  border: 1.5px solid #dcdcdc;
+  color: #000000;
+}
+
+.email-btn:hover {
+  background: #6a5acd;
+}
+
+/* ================================
+   ICONS
+================================ */
+.google-icon,
+.social-icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* ================================
+   OR DIVIDER
+================================ */
+.or {
+  text-align: center;
+  font-size: 13px;
+  color: #999;
+  margin: 18px 0;
+}
+
+/* ================================
+   FORM ROWS
+================================ */
+.row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.row input {
+  width: 100%;
+  padding: 11px 12px;
+  border-radius: 6px;
+  border: 1px solid #dcdcdc;
+  font-size: 14px;
+}
+
+/* ================================
+   PASSWORD ROW
+================================ */
+.password-row {
+  position: relative;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+/* ================================
+   MESSAGES
+================================ */
+.message {
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.error {
+  color: #d93025;
+}
+
+.success {
+  color: #188038;
+}
+
+/* ================================
+   CREATE BUTTON
+================================ */
+.create-btn {
+  width: 100%;
+  height: 48px;
+  margin-top: 16px;
+
+  background: #6a5acd;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.create-btn:hover {
+  background: #5a4bcf;
+}
+
+/* ================================
+   FOOTER TEXT
+================================ */
+.login-text {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.terms {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 12px;
+  color: #888;
+}

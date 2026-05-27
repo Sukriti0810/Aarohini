@@ -1,0 +1,93 @@
+/* Page background */
+.seller-dashboard-page {
+  min-height: 100vh;
+  background: #f5f6fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* Card container */
+.seller-dashboard-card {
+  width: 100%;
+  max-width: 1200px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px 40px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+.dashboard-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #5b2ecc;
+  margin-bottom: 5px;
+}
+
+.dashboard-title span {
+  font-size: 28px;
+}
+
+/* Subtitle */
+.dashboard-subtitle {
+  color: #7f8c8d;
+  margin-bottom: 25px;
+}
+
+/* Table */
+.seller-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+/* Header */
+.seller-table thead {
+  background: #f1f2f6;
+}
+
+.seller-table th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Rows */
+.seller-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Hover row */
+.seller-table tbody tr:hover {
+  background: #fafafa;
+}
+
+/* Clickable brand */
+.clickable {
+  color: #6c5ce7;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.clickable:hover {
+  text-decoration: underline;
+}
+
+/* Delete button */
+.delete-btn {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.delete-btn:hover {
+  background: #e84141;
+}

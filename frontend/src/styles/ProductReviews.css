@@ -1,0 +1,35 @@
+.review-section{
+margin-top:40px;
+}
+
+.review-card{
+border-bottom:1px solid #eee;
+padding:16px 0;
+}
+
+.review-top{
+display:flex;
+gap:10px;
+align-items:center;
+margin-bottom:6px;
+}
+
+.review-rating{
+color:#ff9800;
+font-weight:600;
+}
+
+.review-user{
+font-weight:600;
+}
+
+.review-text{
+color:#444;
+margin-bottom:10px;
+}
+
+.review-image{
+width:120px;
+border-radius:6px;
+margin-top:6px;
+}

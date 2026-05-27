@@ -1,0 +1,124 @@
+/* PAGE BACKGROUND */
+.agent-container {
+  max-width: 520px;
+  margin: auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* HEADING */
+.agent-container h2 {
+  text-align: center;
+  margin-bottom: 22px;
+  color: #222;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* FORM */
+.agent-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* INPUTS & DROPDOWNS */
+.agent-container input,
+.agent-container select {
+  padding: 14px 16px;
+  font-size: 16px;              /* 🔥 FIXED SMALL TEXT */
+  border-radius: 8px;
+  border: 1.5px solid #cbd5e1;
+  outline: none;
+  background-color: #fff;
+  color: #111;
+  width: 100%;
+}
+
+/* DROPDOWN TEXT */
+.agent-container select option {
+  font-size: 16px;
+  padding: 10px;
+}
+
+/* PLACEHOLDER */
+.agent-container input::placeholder {
+  color: #6b7280;
+  font-size: 15px;
+}
+
+/* FOCUS EFFECT */
+.agent-container input:focus,
+.agent-container select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+/* BUTTON */
+.agent-container button {
+  margin-top: 10px;
+  padding: 14px;
+  font-size: 17px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.agent-container button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* SUCCESS MESSAGE */
+.success-box {
+  background-color: #e6fffa;
+  color: #065f46;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* ERROR MESSAGE */
+.error-text {
+  color: #dc2626;
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* MOBILE FRIENDLY */
+@media (max-width: 600px) {
+  .agent-container {
+    padding: 22px;
+  }
+
+  .agent-container h2 {
+    font-size: 20px;
+  }
+
+  .agent-container input,
+  .agent-container select {
+    font-size: 15px;
+    padding: 12px;
+  }
+
+  .agent-container button {
+    font-size: 16px;
+    padding: 12px;
+  }
+}
+/* Space after Delivery Agent Form */
+.agent-container {
+  margin-bottom: 60px;   /* 🔥 increase/decrease as needed */
+}

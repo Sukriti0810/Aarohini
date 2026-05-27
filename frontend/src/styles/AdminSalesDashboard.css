@@ -1,0 +1,82 @@
+/* =================== Admin Clothing Sales Dashboard =================== */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f6fa;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+h1, h2, h3, h4 {
+  margin: 0;
+  font-weight: 600;
+}
+
+h1 { font-size: 28px; margin-bottom: 20px; }
+h2 { font-size: 24px; margin-top: 10px; }
+h3 { font-size: 18px; margin-bottom: 10px; }
+h4 { font-size: 16px; margin-bottom: 5px; }
+
+/* Container */
+.admin-dashboard-container {
+  padding: 30px;
+}
+
+/* KPI Cards */
+.kpi-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: white;
+  padding: 20px 25px;
+  border-radius: 12px;
+  min-width: 180px;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card h2 {
+  margin-top: 10px;
+  font-size: 24px;
+  color: #fff;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Color Variants for Cards */
+.card.orders { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+.card.sales { background: linear-gradient(135deg, #43e97b, #38f9d7); }
+.card.items { background: linear-gradient(135deg, #f093fb, #f5576c); }
+.card.avg { background: linear-gradient(135deg, #667eea, #764ba2); }
+
+/* Charts Grid */
+.chart-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+canvas {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .chart-grid { grid-template-columns: 1fr; }
+}

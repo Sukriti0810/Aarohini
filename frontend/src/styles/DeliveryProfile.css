@@ -1,0 +1,117 @@
+.dashboard-wrapper {
+  padding-top: 120px;
+  min-height: 100vh;
+  background: #f1f3f6;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-container {
+  width: 100%;
+  max-width: 480px;
+}
+
+.profile-header {
+  background: linear-gradient(135deg, #d455a2, #ff47c8);
+  color: white;
+  padding: 22px;
+  border-radius: 12px 12px 0 0;
+}
+
+.profile-header h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.profile-header p {
+  margin-top: 6px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.profile-card {
+  background: white;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  padding: 20px 24px;
+}
+
+.profile-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.profile-row:last-child {
+  border-bottom: none;
+}
+
+.profile-row span {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+}
+
+.profile-row p {
+  font-size: 15px;
+  color: #111;
+  font-weight: 600;
+  text-align: right;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.primary-btn {
+  flex: 1;
+  padding: 12px;
+  background: #2874f0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background: #ff47c8;
+}
+
+.secondary-btn {
+  flex: 1;
+  padding: 12px;
+  background: #fff;
+  color: #d455a2;
+  border: 2px solid #d455a2;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.secondary-btn:hover {
+  background: #f1f7ff;
+}
+
+/* 🔥 LOGOUT BUTTON STYLE */
+.logout-btn {
+  flex: 1;
+  padding: 12px;
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #e60023;
+}

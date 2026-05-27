@@ -1,0 +1,102 @@
+/* Overlay wrapper */
+.account-menu-wrapper {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+}
+
+/* Main popup */
+.account-menu {
+  position: absolute;
+  top: 68px;
+  right: 22px;
+  width: 230px;               /* ⬇ smaller width */
+  background: #fff;
+  border-radius: 8px;
+  padding: 12px;              /* ⬇ tighter padding */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
+  font-family: "Inter", sans-serif;
+}
+
+/* Heading */
+.account-menu h3 {
+  font-size: 15px;            /* ⬇ reduced */
+  margin-bottom: 3px;
+  font-weight: 600;
+}
+
+/* Subtitle */
+.account-menu p {
+  font-size: 11.5px;          /* ⬇ reduced */
+  color: #666;
+  margin-bottom: 8px;
+}
+
+/* Login buttons */
+.login-buttons {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.login-btn {
+  flex: 1;
+  padding: 5px 0;             /* ⬇ smaller buttons */
+  font-size: 11.5px;
+  border-radius: 5px;
+  border: none;
+  background: #ff6f61;
+  color: white;
+  cursor: pointer;
+}
+
+.login-btn.outline {
+  background: white;
+  color: #ff6f61;
+  border: 1px solid #ff6f61;
+}
+
+/* Menu list */
+.menu-section {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;                   /* ⬇ tighter spacing */
+}
+
+/* Menu items */
+.pointer-btn {
+  text-align: left;
+  font-size: 12px;            /* ⬇ reduced */
+  padding: 5px 4px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #333;
+  border-radius: 4px;
+}
+
+.pointer-btn:hover {
+  background: #f3f3f3;
+}
+
+/* Highlight */
+.delivery-agent-btn {
+  font-weight: 500;
+}
+
+/* Safety */
+.account-menu * {
+  box-sizing: border-box;
+}
+.logout-btn {
+  color: red;
+  font-weight: 600;
+  border-top: 1px solid #ddd;
+  margin-top: 15px;
+  padding-top: 15px;
+}
+
+.logout-btn:hover {
+  background-color: #ffecec;
+  color: darkred;
+}

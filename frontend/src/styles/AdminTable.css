@@ -1,0 +1,88 @@
+.admin-table-wrapper {
+  padding: 40px 60px;
+  min-height: 100vh;
+  background: #f6f7fb;
+}
+
+.admin-table-wrapper h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #333;
+  text-align: center;
+}
+
+/* Table container */
+.admin-table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  table-layout: fixed; /* 🔥 THIS FIXES ALIGNMENT */
+}
+
+/* Header */
+.admin-table-wrapper thead {
+  background: linear-gradient(135deg, #6a5acd, #8a7bff);
+}
+
+.admin-table-wrapper th {
+  padding: 16px 20px;
+  text-align: left;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Body */
+.admin-table-wrapper td {
+  padding: 16px 20px; /* MUST match th */
+  font-size: 14px;
+  color: #444;
+  border-bottom: 1px solid #eee;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Row hover */
+.admin-table-wrapper tbody tr:hover {
+  background: #f4f6ff;
+}
+
+/* Clickable names */
+.admin-table-wrapper a {
+  color: #6a5acd;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.admin-table-wrapper a:hover {
+  text-decoration: underline;
+}
+
+/* Status colors */
+.status-active {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.status-inactive {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .admin-table-wrapper {
+    padding: 20px;
+  }
+
+  .admin-table-wrapper th,
+  .admin-table-wrapper td {
+    padding: 12px;
+    font-size: 12px;
+  }
+}
