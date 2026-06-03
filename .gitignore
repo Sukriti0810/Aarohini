@@ -4,3 +4,9 @@ dist/
 build/
 coverage/
 *.log
+# Firebase Admin Keys
+backend/serviceAccountKey.json
+backend/serviceAccountKey*.json
+
+# Environment Variables
+.env
